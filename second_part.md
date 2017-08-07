@@ -2,9 +2,9 @@
 
 [Текст задания](https://github.com/maranqz/rkg.test.task/blob/master/task.pdf)
 
-[Описание базы данных](database)
+[Описание базы данных](https://github.com/maranqz/rkg.test.task/wiki/second_part_database)
 
-[Описание классов](class)
+[Описание классов](https://github.com/maranqz/rkg.test.task/wiki/second_part_class)
 
 Будет создан Yii2 модуль.
 
